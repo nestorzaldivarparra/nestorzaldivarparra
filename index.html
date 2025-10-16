@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Néstor Zaldivar Parra - Desktop App Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#1E40AF'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 py-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">Néstor Zaldivar Parra</h1>
+                    <p class="text-gray-600 mt-1">Desktop Application Developer</p>
+                </div>
+                <div class="hidden md:block">
+                    <span class="inline-block bg-primary text-white px-3 py-1 rounded-full text-sm">
+                        México
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-16">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                Desktop Applications Specialist
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">
+                Building powerful, efficient desktop applications with modern technologies
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white bg-opacity-20 backdrop-blur-sm px-4 py-2 rounded-lg">WPF</span>
+                <span class="bg-white bg-opacity-20 backdrop-blur-sm px-4 py-2 rounded-lg">Electron</span>
+                <span class="bg-white bg-opacity-20 backdrop-blur-sm px-4 py-2 rounded-lg">Tauri</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-gray-900 mb-8 text-center">About Me</h3>
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    I'm a passionate desktop application developer based in Mexico, specializing in creating 
+                    robust and user-friendly applications using WPF, Electron, and Tauri frameworks.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    With expertise spanning from traditional Windows desktop applications to modern cross-platform 
+                    solutions, I focus on delivering high-performance applications that provide exceptional user experiences.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-gray-900 mb-12 text-center">Technical Expertise</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- WPF -->
+                <div class="text-center p-6 rounded-lg border-2 border-gray-200 hover:border-primary transition-colors">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">WPF</h4>
+                    <p class="text-gray-600">
+                        Windows Presentation Foundation development with C# for rich desktop applications
+                    </p>
+                </div>
+
+                <!-- Electron -->
+                <div class="text-center p-6 rounded-lg border-2 border-gray-200 hover:border-primary transition-colors">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Electron</h4>
+                    <p class="text-gray-600">
+                        Cross-platform desktop applications using web technologies
+                    </p>
+                </div>
+
+                <!-- Tauri -->
+                <div class="text-center p-6 rounded-lg border-2 border-gray-200 hover:border-primary transition-colors">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-2">Tauri</h4>
+                    <p class="text-gray-600">
+                        Lightweight, secure desktop applications with Rust backend
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold text-gray-900 mb-8">Get In Touch</h3>
+            <p class="text-lg text-gray-700 mb-8">
+                Ready to build your next desktop application? Let's discuss your project!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="mailto:contact@example.com" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-secondary transition-colors inline-block">
+                    Send Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="text-gray-400">
+                © 2024 Néstor Zaldivar Parra. Desktop Application Developer.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
